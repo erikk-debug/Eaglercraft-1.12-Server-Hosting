@@ -1,0 +1,62 @@
+{
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "entered_water": "2025-10-06 02:55:02 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "entered_water": "2025-10-06 02:55:02 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "entered_water": "2025-10-06 02:55:02 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2025-10-06 03:34:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/boat": {
+    "criteria": {
+      "entered_water": "2025-10-06 02:55:02 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "entered_water": "2025-10-06 02:55:02 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "entered_water": "2025-10-06 02:55:02 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "ice_flats": "2025-10-06 02:48:01 +0000",
+      "frozen_river": "2025-10-06 02:48:06 +0000",
+      "forest": "2025-10-06 03:33:58 +0000",
+      "birch_forest": "2025-10-06 02:46:52 +0000",
+      "deep_ocean": "2025-10-06 02:45:35 +0000",
+      "beaches": "2025-10-06 02:45:34 +0000",
+      "forest_hills": "2025-10-06 02:47:01 +0000",
+      "plains": "2025-10-06 02:43:54 +0000",
+      "ice_mountains": "2025-10-06 02:48:11 +0000",
+      "birch_forest_hills": "2025-10-06 02:50:56 +0000",
+      "ocean": "2025-10-06 02:45:50 +0000",
+      "cold_beach": "2025-10-06 02:48:17 +0000",
+      "river": "2025-10-06 02:47:13 +0000"
+    },
+    "done": false
+  }
+}

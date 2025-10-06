@@ -1,0 +1,822 @@
+25-10-02 03:51:03 [INFO] Logger started.
+25-10-02 03:51:03 [INFO] Logging system initialized.
+25-10-02 03:51:03 [INFO] Detected Minecraft version: 1.12.2
+25-10-02 03:51:08 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-02 03:51:08 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-02 03:51:08 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-02 03:51:08 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-02 03:51:08 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-02 03:51:08 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-02 03:51:08 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-02 03:51:08 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-02 03:51:08 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-02 03:51:08 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-02 03:51:08 [INFO] Packet level access: ProtocolLib is not available.
+25-10-02 03:51:08 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-02 03:51:08 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-02 03:51:13 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-02 03:51:13 [INFO] Post-enable running...
+25-10-02 03:51:13 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-02 03:51:13 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-02 03:51:13 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-02 03:51:13 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-02 03:51:13 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-02 03:51:13 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-02 03:51:13 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-02 03:51:13 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-02 03:51:13 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-02 03:51:13 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-02 03:51:13 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-02 03:51:13 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-02 03:51:14 [INFO] Post-enable finished.
+25-10-02 03:51:14 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-02 03:55:47 [INFO] Removed hook: AllViolations(NCP) [1.0].
+25-10-02 03:55:47 [FINE] | cancel.dead 0 | cancel.offline 0 | block.interact.look.current 0 | block.interact.look.flying.first 0 | block.interact.look.flying.other 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move 0 |
+25-10-02 03:55:47 [INFO] [GenericInstanceRegistry] Registry cleared.
+25-10-02 03:56:09 [INFO] Logger started.
+25-10-02 03:56:09 [INFO] Logging system initialized.
+25-10-02 03:56:09 [INFO] Detected Minecraft version: 1.12.2
+25-10-02 03:56:20 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-02 03:56:20 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-02 03:56:20 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-02 03:56:20 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-02 03:56:20 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-02 03:56:20 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-02 03:56:20 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-02 03:56:20 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-02 03:56:20 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-02 03:56:20 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-02 03:56:20 [INFO] Packet level access: ProtocolLib is not available.
+25-10-02 03:56:20 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-02 03:56:20 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-02 03:56:28 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-02 03:56:28 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-02 03:56:28 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-02 03:56:28 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-02 03:56:28 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-02 03:56:28 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-02 03:56:28 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-02 03:56:28 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-02 03:56:28 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-02 03:56:28 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-02 03:56:28 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-02 03:56:28 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-02 03:56:28 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-02 03:56:28 [INFO] Post-enable running...
+25-10-02 03:56:30 [INFO] Post-enable finished.
+25-10-02 03:56:30 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-02 04:07:47 [INFO] Logger started.
+25-10-02 04:07:47 [INFO] Logging system initialized.
+25-10-02 04:07:47 [INFO] Detected Minecraft version: 1.12.2
+25-10-02 04:07:54 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-02 04:07:54 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-02 04:07:54 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-02 04:07:54 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-02 04:07:54 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-02 04:07:54 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-02 04:07:54 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-02 04:07:54 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-02 04:07:54 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-02 04:07:55 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-02 04:07:55 [INFO] Packet level access: ProtocolLib is not available.
+25-10-02 04:07:55 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-02 04:07:55 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-02 04:07:57 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-02 04:07:57 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-02 04:07:57 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-02 04:07:57 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-02 04:07:57 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-02 04:07:57 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-02 04:07:57 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-02 04:07:57 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-02 04:07:57 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-02 04:07:57 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-02 04:07:57 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-02 04:07:57 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-02 04:07:57 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-02 04:07:57 [INFO] Post-enable running...
+25-10-02 04:07:58 [INFO] Post-enable finished.
+25-10-02 04:07:58 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-02 04:14:32 [INFO] Removed hook: AllViolations(NCP) [1.0].
+25-10-02 04:14:32 [FINE] | cancel.dead 0 | cancel.offline 0 | block.interact.look.current 0 | block.interact.look.flying.first 0 | block.interact.look.flying.other 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move 205 (205/0) |
+25-10-02 04:14:32 [INFO] [GenericInstanceRegistry] Registry cleared.
+25-10-02 04:14:42 [INFO] Logger started.
+25-10-02 04:14:42 [INFO] Logging system initialized.
+25-10-02 04:14:42 [INFO] Detected Minecraft version: 1.12.2
+25-10-02 04:14:46 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-02 04:14:46 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-02 04:14:46 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-02 04:14:46 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-02 04:14:46 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-02 04:14:46 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-02 04:14:46 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-02 04:14:46 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-02 04:14:46 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-02 04:14:46 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-02 04:14:46 [INFO] Packet level access: ProtocolLib is not available.
+25-10-02 04:14:46 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-02 04:14:46 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-02 04:14:50 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-02 04:14:50 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-02 04:14:50 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-02 04:14:50 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-02 04:14:50 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-02 04:14:50 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-02 04:14:50 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-02 04:14:50 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-02 04:14:50 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-02 04:14:50 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-02 04:14:50 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-02 04:14:50 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-02 04:14:50 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-02 04:14:50 [INFO] Post-enable running...
+25-10-02 04:14:51 [INFO] Post-enable finished.
+25-10-02 04:14:51 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-02 04:16:12 [INFO] Removed hook: AllViolations(NCP) [1.0].
+25-10-02 04:16:12 [FINE] | cancel.dead 0 | cancel.offline 0 | block.interact.look.current 0 | block.interact.look.flying.first 0 | block.interact.look.flying.other 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move 0 |
+25-10-02 04:16:12 [INFO] [GenericInstanceRegistry] Registry cleared.
+25-10-02 04:18:13 [INFO] Logger started.
+25-10-02 04:18:13 [INFO] Logging system initialized.
+25-10-02 04:18:13 [INFO] Detected Minecraft version: 1.12.2
+25-10-02 04:18:18 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-02 04:18:18 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-02 04:18:18 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-02 04:18:18 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-02 04:18:18 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-02 04:18:18 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-02 04:18:18 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-02 04:18:18 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-02 04:18:18 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-02 04:18:18 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-02 04:18:18 [INFO] Packet level access: ProtocolLib is not available.
+25-10-02 04:18:18 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-02 04:18:18 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-02 04:18:23 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-02 04:18:23 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-02 04:18:23 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-02 04:18:23 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-02 04:18:23 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-02 04:18:23 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-02 04:18:23 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-02 04:18:23 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-02 04:18:23 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-02 04:18:23 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-02 04:18:23 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-02 04:18:23 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-02 04:18:23 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-02 04:18:23 [INFO] Post-enable running...
+25-10-02 04:18:24 [INFO] Post-enable finished.
+25-10-02 04:18:24 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-02 04:19:13 [INFO] Removed hook: AllViolations(NCP) [1.0].
+25-10-02 04:19:13 [FINE] | cancel.dead 0 | cancel.offline 0 | block.interact.look.current 0 | block.interact.look.flying.first 0 | block.interact.look.flying.other 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move 0 |
+25-10-02 04:19:13 [INFO] [GenericInstanceRegistry] Registry cleared.
+25-10-02 04:19:22 [INFO] Logger started.
+25-10-02 04:19:22 [INFO] Logging system initialized.
+25-10-02 04:19:22 [INFO] Detected Minecraft version: 1.12.2
+25-10-02 04:19:26 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-02 04:19:26 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-02 04:19:26 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-02 04:19:26 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-02 04:19:26 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-02 04:19:26 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-02 04:19:26 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-02 04:19:26 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-02 04:19:26 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-02 04:19:26 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-02 04:19:26 [INFO] Packet level access: ProtocolLib is not available.
+25-10-02 04:19:26 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-02 04:19:26 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-02 04:19:31 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-02 04:19:31 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-02 04:19:31 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-02 04:19:31 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-02 04:19:31 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-02 04:19:31 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-02 04:19:31 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-02 04:19:31 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-02 04:19:31 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-02 04:19:31 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-02 04:19:31 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-02 04:19:31 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-02 04:19:31 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-02 04:19:31 [INFO] Post-enable running...
+25-10-02 04:19:33 [INFO] Post-enable finished.
+25-10-02 04:19:33 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-02 10:47:22 [INFO] Logger started.
+25-10-02 10:47:22 [INFO] Logging system initialized.
+25-10-02 10:47:22 [INFO] Detected Minecraft version: 1.12.2
+25-10-02 10:47:30 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-02 10:47:30 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-02 10:47:30 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-02 10:47:30 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-02 10:47:30 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-02 10:47:30 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-02 10:47:30 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-02 10:47:30 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-02 10:47:30 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-02 10:47:30 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-02 10:47:30 [INFO] Packet level access: ProtocolLib is not available.
+25-10-02 10:47:30 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-02 10:47:30 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-02 10:47:33 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-02 10:47:33 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-02 10:47:33 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-02 10:47:33 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-02 10:47:33 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-02 10:47:33 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-02 10:47:33 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-02 10:47:33 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-02 10:47:33 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-02 10:47:33 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-02 10:47:33 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-02 10:47:33 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-02 10:47:33 [INFO] Post-enable running...
+25-10-02 10:47:33 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-02 10:47:34 [INFO] Post-enable finished.
+25-10-02 10:47:34 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-02 10:54:45 [INFO] Removed hook: AllViolations(NCP) [1.0].
+25-10-02 10:54:45 [FINE] | cancel.dead 0 | cancel.offline 0 | block.interact.look.current 2 (2/0) | block.interact.look.flying.first 0 | block.interact.look.flying.other 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move 29 (29/0) |
+25-10-02 10:54:45 [INFO] [GenericInstanceRegistry] Registry cleared.
+25-10-02 10:54:56 [INFO] Logger started.
+25-10-02 10:54:56 [INFO] Logging system initialized.
+25-10-02 10:54:56 [INFO] Detected Minecraft version: 1.12.2
+25-10-02 10:55:00 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-02 10:55:00 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-02 10:55:00 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-02 10:55:00 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-02 10:55:00 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-02 10:55:00 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-02 10:55:00 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-02 10:55:00 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-02 10:55:00 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-02 10:55:01 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-02 10:55:01 [INFO] Packet level access: ProtocolLib is not available.
+25-10-02 10:55:01 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-02 10:55:01 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-02 10:55:05 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-02 10:55:05 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-02 10:55:05 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-02 10:55:05 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-02 10:55:05 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-02 10:55:05 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-02 10:55:05 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-02 10:55:05 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-02 10:55:05 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-02 10:55:05 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-02 10:55:05 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-02 10:55:05 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-02 10:55:06 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-02 10:55:06 [INFO] Post-enable running...
+25-10-02 10:55:07 [INFO] Post-enable finished.
+25-10-02 10:55:07 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-02 11:37:21 [INFO] blackman_1 failed Direction: tried to interact with a block out of their line of sight. VL 11.
+25-10-02 11:37:24 [INFO] blackman_1 failed Direction: tried to interact with a block out of their line of sight. VL 21.
+25-10-02 11:38:25 [INFO] blackman_1 failed Direction: tried to interact with a block out of their line of sight. VL 30.
+25-10-02 12:15:23 [INFO] HighPitched failed SurvivalFly: tried to move: -13.30, 68.38, 679.08 -> -13.30, 68.76, 679.16, d=0.39 (dirty+vdistrel). VL 12.
+25-10-02 12:15:39 [INFO] HighPitched failed SurvivalFly: tried to move: -11.30, 64.42, 757.84 -> -11.20, 64.72, 758.14, d=0.44 (dirty+bunnyslope+vdistrel). VL 5.
+25-10-02 12:34:02 [INFO] Erik failed SurvivalFly: tried to move: 56.23, 5.72, 14.17 -> 56.48, 6.00, 13.97, d=0.42 (dirty+bunnyfriction+bunnyfly(8)+vdistrel). VL 4.
+25-10-02 13:45:43 [INFO] Logger started.
+25-10-02 13:45:43 [INFO] Logging system initialized.
+25-10-02 13:45:43 [INFO] Detected Minecraft version: 1.12.2
+25-10-02 13:45:51 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-02 13:45:51 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-02 13:45:51 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-02 13:45:51 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-02 13:45:51 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-02 13:45:51 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-02 13:45:51 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-02 13:45:51 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-02 13:45:51 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-02 13:45:51 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-02 13:45:51 [INFO] Packet level access: ProtocolLib is not available.
+25-10-02 13:45:51 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-02 13:45:51 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-02 13:45:55 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-02 13:45:55 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-02 13:45:55 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-02 13:45:55 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-02 13:45:55 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-02 13:45:55 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-02 13:45:55 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-02 13:45:55 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-02 13:45:55 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-02 13:45:55 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-02 13:45:55 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-02 13:45:55 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-02 13:45:55 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-02 13:45:55 [INFO] Post-enable running...
+25-10-02 13:45:56 [INFO] Post-enable finished.
+25-10-02 13:45:56 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-02 15:41:07 [INFO] Logger started.
+25-10-02 15:41:07 [INFO] Logging system initialized.
+25-10-02 15:41:07 [INFO] Detected Minecraft version: 1.12.2
+25-10-02 15:41:12 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-02 15:41:12 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-02 15:41:12 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-02 15:41:12 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-02 15:41:12 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-02 15:41:12 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-02 15:41:12 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-02 15:41:12 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-02 15:41:12 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-02 15:41:12 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-02 15:41:12 [INFO] Packet level access: ProtocolLib is not available.
+25-10-02 15:41:12 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-02 15:41:12 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-02 15:41:18 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-02 15:41:18 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-02 15:41:18 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-02 15:41:18 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-02 15:41:18 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-02 15:41:18 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-02 15:41:18 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-02 15:41:18 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-02 15:41:18 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-02 15:41:18 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-02 15:41:18 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-02 15:41:18 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-02 15:41:18 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-02 15:41:18 [INFO] Post-enable running...
+25-10-02 15:41:19 [INFO] Post-enable finished.
+25-10-02 15:41:19 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-02 19:01:31 [INFO] Logger started.
+25-10-02 19:01:31 [INFO] Logging system initialized.
+25-10-02 19:01:31 [INFO] Detected Minecraft version: 1.12.2
+25-10-02 19:01:40 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-02 19:01:40 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-02 19:01:40 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-02 19:01:40 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-02 19:01:40 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-02 19:01:40 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-02 19:01:40 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-02 19:01:40 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-02 19:01:40 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-02 19:01:40 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-02 19:01:40 [INFO] Packet level access: ProtocolLib is not available.
+25-10-02 19:01:40 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-02 19:01:40 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-02 19:01:44 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-02 19:01:44 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-02 19:01:44 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-02 19:01:44 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-02 19:01:44 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-02 19:01:44 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-02 19:01:44 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-02 19:01:44 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-02 19:01:44 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-02 19:01:44 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-02 19:01:44 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-02 19:01:44 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-02 19:01:44 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-02 19:01:44 [INFO] Post-enable running...
+25-10-02 19:01:45 [INFO] Post-enable finished.
+25-10-02 19:01:45 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-02 19:09:52 [INFO] Logger started.
+25-10-02 19:09:52 [INFO] Logging system initialized.
+25-10-02 19:09:52 [INFO] Detected Minecraft version: 1.12.2
+25-10-02 19:09:59 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-02 19:09:59 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-02 19:09:59 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-02 19:09:59 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-02 19:09:59 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-02 19:09:59 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-02 19:09:59 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-02 19:09:59 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-02 19:09:59 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-02 19:09:59 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-02 19:09:59 [INFO] Packet level access: ProtocolLib is not available.
+25-10-02 19:09:59 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-02 19:09:59 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-02 19:10:03 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-02 19:10:03 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-02 19:10:03 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-02 19:10:03 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-02 19:10:03 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-02 19:10:03 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-02 19:10:03 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-02 19:10:03 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-02 19:10:03 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-02 19:10:03 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-02 19:10:03 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-02 19:10:03 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-02 19:10:03 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-02 19:10:03 [INFO] Post-enable running...
+25-10-02 19:10:04 [INFO] Post-enable finished.
+25-10-02 19:10:04 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-02 20:41:01 [INFO] Logger started.
+25-10-02 20:41:01 [INFO] Logging system initialized.
+25-10-02 20:41:01 [INFO] Detected Minecraft version: 1.12.2
+25-10-02 20:41:07 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-02 20:41:07 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-02 20:41:07 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-02 20:41:07 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-02 20:41:07 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-02 20:41:07 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-02 20:41:07 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-02 20:41:07 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-02 20:41:07 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-02 20:41:07 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-02 20:41:07 [INFO] Packet level access: ProtocolLib is not available.
+25-10-02 20:41:07 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-02 20:41:07 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-02 20:41:11 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-02 20:41:11 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-02 20:41:11 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-02 20:41:11 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-02 20:41:11 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-02 20:41:11 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-02 20:41:11 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-02 20:41:11 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-02 20:41:11 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-02 20:41:11 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-02 20:41:11 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-02 20:41:11 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-02 20:41:11 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-02 20:41:11 [INFO] Post-enable running...
+25-10-02 20:41:12 [INFO] Post-enable finished.
+25-10-02 20:41:12 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-02 21:55:00 [WARNING] [MOVING] [HighPitched]  TP UNKNOWN (set back was overridden): Location{world=CraftWorld{name=world},x=3665.3209217910585,y=76.0,z=253.75637983522,pitch=12.599878,yaw=9.59425}
+25-10-02 21:57:37 [INFO] HighPitched failed SurvivalFly: tried to move: 3655.46, 78.72, 258.49 -> 3655.46, 79.02, 258.49, d=0.30 (vdistrel). VL 3.
+25-10-02 21:57:50 [INFO] HighPitched failed SurvivalFly: tried to move: 3660.41, 79.66, 263.34 -> 3660.37, 79.96, 263.33, d=0.30 (dirty+vdistrel). VL 7.
+25-10-02 21:59:44 [INFO] HighPitched failed Passable: moved into a block ([blocktype]) from 3654.38, 79.00, 257.70 to 3654.38, 79.00, 257.76 distance 0.06 . VL 10.
+25-10-03 11:32:47 [INFO] Logger started.
+25-10-03 11:32:47 [INFO] Logging system initialized.
+25-10-03 11:32:47 [INFO] Detected Minecraft version: 1.12.2
+25-10-03 11:32:55 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-03 11:32:55 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-03 11:32:55 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-03 11:32:55 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-03 11:32:55 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-03 11:32:55 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-03 11:32:55 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-03 11:32:55 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-03 11:32:55 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-03 11:32:55 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-03 11:32:55 [INFO] Packet level access: ProtocolLib is not available.
+25-10-03 11:32:55 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-03 11:32:55 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-03 11:32:58 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-03 11:32:58 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-03 11:32:58 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-03 11:32:58 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-03 11:32:58 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-03 11:32:58 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-03 11:32:58 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-03 11:32:58 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-03 11:32:58 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-03 11:32:58 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-03 11:32:58 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-03 11:32:58 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-03 11:32:58 [INFO] Post-enable running...
+25-10-03 11:32:58 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-03 11:32:59 [INFO] Post-enable finished.
+25-10-03 11:32:59 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-03 11:46:10 [INFO] ImaginaryTechniq failed SurvivalFly: tried to move: 4829.70, 69.10, -663.55 -> 4829.70, 69.52, -663.55, d=0.42 (data_reset+vdistrel+vdistsb). VL 124.
+25-10-03 12:00:17 [INFO] HighPitched failed SurvivalFly: tried to move: 3645.91, 79.00, 258.84 -> 3645.13, 79.57, 259.20, d=1.03 (dirty+permchecks+hvel+hbufuse+vdistrel+ychincfly+vaccdirty). VL 261.
+25-10-03 12:02:34 [INFO] HighPitched failed SurvivalFly: tried to move: -222.50, 207.02, 328.50 -> -222.50, 207.10, 328.50, d=0.08 (vdistrel+vdistsb+ychincfly+maxphase). VL 200.
+25-10-03 12:03:30 [INFO] HighPitched failed SurvivalFly: tried to move: -230.50, 206.02, 338.50 -> -230.50, 206.10, 338.50, d=0.08 (vdistrel+vdistsb+ychincfly+maxphase). VL 101.
+25-10-03 12:30:18 [INFO] HighPitched failed SurvivalFly: tried to move: 3664.50, 79.00, 262.50 -> 3664.83, 79.25, 262.73, d=0.47 (bunnyenv+permchecks+bunnyenv+hspeed). VL 45.
+25-10-03 12:32:52 [INFO] ImaginaryTechn failed SurvivalFly: tried to move: 3664.50, 79.00, 261.50 -> 3664.15, 79.36, 261.30, d=0.54 (bunnyenv+permchecks+bunnyenv+hspeed). VL 45.
+25-10-03 12:33:25 [INFO] ImaginaryTechn failed SurvivalFly: tried to move: 3653.50, 78.00, 263.50 -> 3653.11, 78.36, 263.42, d=0.54 (dirty+bunnyenv+permchecks+bunnyenv+hspeed). VL 36.
+25-10-03 12:41:41 [INFO] ImaginaryTechniq failed SurvivalFly: tried to move: -238.29, 191.39, 369.31 -> -238.55, 191.78, 368.88, d=0.64 (dirty+bunnyenv+permchecks+hvel+vdistrel). VL 21.
+25-10-03 12:42:29 [INFO] ImaginaryTechniq failed SurvivalFly: tried to move: -239.50, 192.39, 362.34 -> -239.53, 192.77, 362.33, d=0.39 (dirty+vdistrel). VL 8.
+25-10-03 12:42:52 [INFO] ImaginaryTechniq failed Direction: tried to interact with a block out of their line of sight. VL 11.
+25-10-03 12:42:55 [INFO] ImaginaryTechniq failed Direction: tried to interact with a block out of their line of sight. VL 17.
+25-10-03 12:43:28 [INFO] ImaginaryTechniq failed SurvivalFly: tried to move: -241.79, 64.37, 334.67 -> -241.67, 64.73, 334.66, d=0.39 (dirty+vdistrel). VL 11.
+25-10-03 12:46:33 [INFO] Lifesteal failed SurvivalFly: tried to move: -217.50, 204.02, 336.50 -> -217.50, 204.02, 336.50, d=0.00 (ychdec+maxphase). VL 67.
+25-10-03 12:46:35 [INFO] Lifesteal failed SurvivalFly: tried to move: -217.50, 204.02, 336.50 -> -217.50, 204.02, 336.50, d=0.00 (ychdec+maxphase). VL 112.
+25-10-06 02:21:35 [INFO] Logger started.
+25-10-06 02:21:35 [INFO] Logging system initialized.
+25-10-06 02:21:35 [INFO] Detected Minecraft version: 1.12.2
+25-10-06 02:21:47 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-06 02:21:47 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-06 02:21:47 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-06 02:21:47 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-06 02:21:47 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-06 02:21:47 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-06 02:21:47 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-06 02:21:47 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-06 02:21:47 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-06 02:21:48 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-06 02:21:48 [INFO] Packet level access: ProtocolLib is not available.
+25-10-06 02:21:48 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-06 02:21:48 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-06 02:21:51 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-06 02:21:51 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-06 02:21:51 [INFO] Post-enable running...
+25-10-06 02:21:51 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-06 02:21:51 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-06 02:21:51 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-06 02:21:51 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-06 02:21:51 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-06 02:21:51 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-06 02:21:51 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-06 02:21:51 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-06 02:21:51 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-06 02:21:51 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-06 02:21:52 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-06 02:21:52 [INFO] Post-enable finished.
+25-10-06 02:21:52 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-06 02:28:30 [INFO] Removed hook: AllViolations(NCP) [1.0].
+25-10-06 02:28:30 [FINE] | cancel.dead 0 | cancel.offline 0 | block.interact.look.current 0 | block.interact.look.flying.first 0 | block.interact.look.flying.other 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move 251 (251/0) |
+25-10-06 02:28:30 [INFO] [GenericInstanceRegistry] Registry cleared.
+25-10-06 02:42:42 [INFO] Logger started.
+25-10-06 02:42:42 [INFO] Logging system initialized.
+25-10-06 02:42:42 [INFO] Detected Minecraft version: 1.12.2
+25-10-06 02:42:47 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-06 02:42:47 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-06 02:42:47 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-06 02:42:47 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-06 02:42:47 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-06 02:42:47 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-06 02:42:47 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-06 02:42:47 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-06 02:42:47 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-06 02:42:47 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-06 02:42:47 [INFO] Packet level access: ProtocolLib is not available.
+25-10-06 02:42:47 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-06 02:42:47 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-06 02:42:52 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-06 02:42:52 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-06 02:42:52 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-06 02:42:52 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-06 02:42:52 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-06 02:42:52 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-06 02:42:52 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-06 02:42:52 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-06 02:42:52 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-06 02:42:52 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-06 02:42:52 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-06 02:42:52 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-06 02:42:52 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-06 02:42:52 [INFO] Post-enable running...
+25-10-06 02:42:53 [INFO] Post-enable finished.
+25-10-06 02:42:53 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-06 03:18:33 [INFO] Removed hook: AllViolations(NCP) [1.0].
+25-10-06 03:18:33 [FINE] | cancel.dead 0 | cancel.offline 0 | block.interact.look.current 131 (131/0) | block.interact.look.flying.first 0 | block.interact.look.flying.other 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move 6187 (6187/0) |
+25-10-06 03:18:33 [INFO] [GenericInstanceRegistry] Registry cleared.
+25-10-06 03:26:48 [INFO] Logger started.
+25-10-06 03:26:48 [INFO] Logging system initialized.
+25-10-06 03:26:48 [INFO] Detected Minecraft version: 1.12.2
+25-10-06 03:26:56 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-06 03:26:56 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-06 03:26:56 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-06 03:26:56 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-06 03:26:56 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-06 03:26:56 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-06 03:26:56 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-06 03:26:56 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-06 03:26:56 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-06 03:26:56 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-06 03:26:56 [INFO] Packet level access: ProtocolLib is not available.
+25-10-06 03:26:56 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-06 03:26:56 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-06 03:27:00 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-06 03:27:00 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-06 03:27:00 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-06 03:27:00 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-06 03:27:00 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-06 03:27:00 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-06 03:27:00 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-06 03:27:00 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-06 03:27:00 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-06 03:27:00 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-06 03:27:00 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-06 03:27:00 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-06 03:27:00 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-06 03:27:00 [INFO] Post-enable running...
+25-10-06 03:27:01 [INFO] Post-enable finished.
+25-10-06 03:27:01 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0
+25-10-06 03:33:17 [INFO] Removed hook: AllViolations(NCP) [1.0].
+25-10-06 03:33:17 [FINE] | cancel.dead 0 | cancel.offline 0 | block.interact.look.current 7 (7/0) | block.interact.look.flying.first 0 | block.interact.look.flying.other 0 | illegalitem 0 | boatsanywhere 0 | throwenderpearl 0 | fakeinvulnerable 0 | eggonentity 0 | event.player.move 140 (140/0) |
+25-10-06 03:33:17 [INFO] [GenericInstanceRegistry] Registry cleared.
+25-10-06 03:33:18 [INFO] Logger started.
+25-10-06 03:33:18 [INFO] Logging system initialized.
+25-10-06 03:33:18 [INFO] Detected Minecraft version: 1.12.2
+25-10-06 03:33:20 [INFO] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+25-10-06 03:33:20 [INFO] Added block-info for Minecraft 1.5 blocks.
+25-10-06 03:33:20 [INFO] Added block-info for Minecraft 1.6.1 blocks.
+25-10-06 03:33:20 [INFO] Added block-info for Minecraft 1.7.2 blocks.
+25-10-06 03:33:20 [INFO] Added block-info for Minecraft 1.8 blocks.
+25-10-06 03:33:20 [INFO] Added block-info for Minecraft 1.9 blocks.
+25-10-06 03:33:20 [INFO] Added block-info for Minecraft 1.10 blocks.
+25-10-06 03:33:20 [INFO] Added block-info for Minecraft 1.11 blocks.
+25-10-06 03:33:20 [INFO] Added block-info for Minecraft 1.12 blocks.
+25-10-06 03:33:20 [INFO] Inventory checks: FastConsume is available, disabled InstantEat.
+25-10-06 03:33:20 [INFO] Packet level access: ProtocolLib is not available.
+25-10-06 03:33:20 [INFO] Force disable FastHeal on Minecraft 1.9 and later.
+25-10-06 03:33:20 [INFO] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+25-10-06 03:33:22 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.stats.Counters
+25-10-06 03:33:22 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.workaround.WRPT
+25-10-06 03:33:22 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.location.tracking.LocationTrace$TraceEntryPool
+25-10-06 03:33:22 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.utilities.entity.PassengerUtil
+25-10-06 03:33:22 [INFO] [GenericInstanceRegistry] Registered for itself: java.util.Random
+25-10-06 03:33:22 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.IBridgeCrossPlugin: fr.neatmonster.nocheatplus.compat.meta.BridgeCrossPlugin
+25-10-06 03:33:22 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.compat.MCAccess: fr.neatmonster.nocheatplus.compat.cbdev.MCAccessCBDev
+25-10-06 03:33:22 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.utilities.map.BlockCache: fr.neatmonster.nocheatplus.compat.cbdev.BlockCacheCBDev
+25-10-06 03:33:22 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.modifier.IAttributeAccess: fr.neatmonster.nocheatplus.compat.cbdev.AttributeAccess
+25-10-06 03:33:22 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessLastPositionAndLook: fr.neatmonster.nocheatplus.compat.cbdev.EntityAccessLastPositionAndLook
+25-10-06 03:33:22 [INFO] [GenericInstanceRegistry] Registered for fr.neatmonster.nocheatplus.components.entity.IEntityAccessVehicle: fr.neatmonster.nocheatplus.compat.bukkit.EntityAccessVehicleMultiPassenger
+25-10-06 03:33:22 [INFO] [GenericInstanceRegistry] Registered for itself: fr.neatmonster.nocheatplus.checks.moving.util.AuxMoving
+25-10-06 03:33:22 [INFO] Added hook: AllViolations(NCP) [1.0].
+25-10-06 03:33:22 [INFO] Post-enable running...
+25-10-06 03:33:23 [INFO] Post-enable finished.
+25-10-06 03:33:23 [INFO] ---- Version information ----
+#### Server ####
+git-Paper-1620 ~MC: 1.12.2~
+  detected: 1.12.2
+#### NoCheatPlus ####
+Plugin: 3.16.0-RC-sMD5NET-b1134
+MCAccess: 1.12-1.12.2 / Spigot-CB-1.12_R1
+Features:
+  blocks: BlocksMC1_4 | BlocksMC1_5 | BlocksMC1_6_1 | BlocksMC1_7_2 | BlocksMC1_8 | BlocksMC1_9 | BlocksMC1_10 | BlocksMC1_11 | BlocksMC1_12
+  checks: FastConsume | Gutenberg | HotFixFallingBlockPortalEnter
+  defaults: pvpKnockBackVelocity
+Hooks: AllViolations~NCP~ 1.0

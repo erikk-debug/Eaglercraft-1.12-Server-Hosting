@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1759494956621
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1759494961282
+  login: 1759494751743
+money: '0'
+last-account-name: ImaginaryTechn
+lastlocation:
+  world: c584cbab-6861-4f46-9a65-80e3829b67b7
+  world-name: world
+  x: -221.5
+  y: 201.0
+  z: 332.5
+  yaw: 0.7499998807907104
+  pitch: 15.149999618530273
+logoutlocation:
+  world: c584cbab-6861-4f46-9a65-80e3829b67b7
+  world-name: world
+  x: 3657.5
+  y: 78.0
+  z: 263.5
+  yaw: 96.45037078857422
+  pitch: 46.799888610839844

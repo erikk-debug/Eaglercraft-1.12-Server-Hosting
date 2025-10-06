@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1759494690501
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1759495539979
+  login: 1759495535436
+money: '54.55999999999997'
+last-account-name: HighPitched
+logoutlocation:
+  world: c584cbab-6861-4f46-9a65-80e3829b67b7
+  world-name: world
+  x: -250.823894493502
+  y: 191.0
+  z: 328.919415966871
+  yaw: 167.10035705566406
+  pitch: 88.79999542236328
+lastlocation:
+  world: c584cbab-6861-4f46-9a65-80e3829b67b7
+  world-name: world
+  x: -217.46409516473585
+  y: 198.0
+  z: 339.30000001192093
+  yaw: 32.099998474121094
+  pitch: -2.5500001907348633

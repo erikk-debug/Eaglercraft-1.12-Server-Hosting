@@ -1,0 +1,20 @@
+[
+  {
+    "uuid": "a4957ce5-65e5-423a-a078-f8bba814642d",
+    "name": "mde",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "bbdc60ef-61c2-3d70-8633-e83763982cf1",
+    "name": "blackman_",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "601eff1d-a1cc-3161-aec0-a9147ca4d936",
+    "name": "SchoolSMP_Admin",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]

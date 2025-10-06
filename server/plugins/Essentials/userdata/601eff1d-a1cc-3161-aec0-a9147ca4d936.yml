@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1759721637027
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1759721812200
+  login: 1759721624196
+money: '0'
+last-account-name: SchoolSMP_Admin
+lastlocation:
+  world: eed56e6e-2e34-4219-98c1-07911157a8bf
+  world-name: world
+  x: 58.91746158288015
+  y: 71.0
+  z: -153.8409224294977
+  yaw: -178.34996032714844
+  pitch: 12.4500093460083
+logoutlocation:
+  world: eed56e6e-2e34-4219-98c1-07911157a8bf
+  world-name: world
+  x: 2.4846896707402755E7
+  y: 62.0
+  z: -5063657.158872968
+  yaw: 17.19488525390625
+  pitch: 42.89999771118164

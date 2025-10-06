@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1759405348674
+  login: 1759405271451
+money: '0'
+last-account-name: youstupidninja
+logoutlocation:
+  world: c584cbab-6861-4f46-9a65-80e3829b67b7
+  world-name: world
+  x: -240.29595509633808
+  y: 63.0
+  z: 400.93079137533584
+  yaw: 70.64987182617188
+  pitch: 86.69996643066406

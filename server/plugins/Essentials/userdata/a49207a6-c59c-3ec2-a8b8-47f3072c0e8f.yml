@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1759495651749
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1759495720181
+  login: 1759495558639
+money: '0'
+last-account-name: Zodiac
+lastlocation:
+  world: c584cbab-6861-4f46-9a65-80e3829b67b7
+  world-name: world
+  x: -247.68451558760393
+  y: 191.0
+  z: 328.4868593122242
+  yaw: 119.78824615478516
+  pitch: 45.44999694824219
+logoutlocation:
+  world: c584cbab-6861-4f46-9a65-80e3829b67b7
+  world-name: world
+  x: -280.07621780949694
+  y: 69.0
+  z: 221.58672738057462
+  yaw: 301.1990966796875
+  pitch: 32.549983978271484
